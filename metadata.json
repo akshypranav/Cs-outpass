@@ -1,0 +1,6 @@
+{
+  "name": "CS Outpass",
+  "description": "Parent arrival and multi-tier student campus leave management system for CS Academy, Erode with role-based access for Parents, Class Teachers, and Level In-Charges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
